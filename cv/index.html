@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shaik Mohammed Sameer — Cloud Engineer Portfolio showcasing cloud architecture, CI/CD pipelines, projects, technical blogs, and experience." />
+  <title>Shaik Mohammed Sameer | Cloud Engineer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Top-right Global Theme Toggle -->
+  <button
+    id="theme-toggle"
+    class="theme-toggle"
+    type="button"
+    aria-label="Toggle light and dark theme"
+    title="Switch Light / Dark Mode"
+  >
+    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+    </svg>
+  </button>
+
+  <!-- Floating Side Navigation (Desktop right / Mobile bottom bar) -->
+  <nav class="side-nav" aria-label="Primary section navigation">
+    <a href="#home" class="nav-btn active" data-section="home" aria-label="Home" data-tooltip="Home">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 3l9 8h-3v9h-5v-6h-2v6H6v-9H3l9-8z" />
+      </svg>
+    </a>
+    <a href="#about" class="nav-btn" data-section="about" aria-label="About Me" data-tooltip="About">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 12a4.5 4.5 0 1 0-4.5-4.5A4.5 4.5 0 0 0 12 12zm0 2c-4.42 0-8 2.24-8 5v1h16v-1c0-2.76-3.58-5-8-5z" />
+      </svg>
+    </a>
+    <a href="#timeline" class="nav-btn" data-section="timeline" aria-label="Experience Timeline" data-tooltip="Timeline">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 10.41l3.29 3.3-1.42 1.41L11 13.24V6h2v6.41z" />
+      </svg>
+    </a>
+    <a href="#projects" class="nav-btn" data-section="projects" aria-label="Projects" data-tooltip="Projects">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8l-2-2z" />
+      </svg>
+    </a>
+    <a href="#blogs" class="nav-btn" data-section="blogs" aria-label="Blogs" data-tooltip="Blogs">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zm-2 6H7V7h10v2zm0 4H7v-2h10v2zm-4 4H7v-2h6v2z" />
+      </svg>
+    </a>
+    <a href="#contact" class="nav-btn" data-section="contact" aria-label="Contact" data-tooltip="Contact">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+      </svg>
+    </a>
+  </nav>
+
+  <main>
+    <!-- ==================== 1. HEADER / HERO SECTION ==================== -->
+    <header id="home" class="section hero-section">
+      <canvas id="constellation-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-grid">
+        <div class="hero-visual reveal">
+          <!-- Custom Crisp SVG Developer Illustration -->
+          <svg class="hero-illustration" viewBox="0 0 520 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Developer working on cloud architecture at a laptop">
+            <!-- Organic backdrop shape -->
+            <path d="M74 316C45 276 58 214 98 182C136 151 158 102 222 86C296 67 372 110 412 172C450 232 478 286 436 320H74V316Z" fill="#171625" />
+            <path d="M96 196C155 170 218 205 268 242" stroke="rgba(255,255,255,0.22)" stroke-width="2" stroke-linecap="round" />
+            <path d="M128 148C194 128 248 164 294 214" stroke="rgba(255,255,255,0.16)" stroke-width="1.8" stroke-linecap="round" />
+
+            <!-- Speech Bubble -->
+            <rect x="78" y="84" width="84" height="36" rx="10" fill="#ffffff" />
+            <polygon points="104,120 116,120 100,134" fill="#ffffff" />
+            <circle cx="102" cy="102" r="4" fill="#ff8c1a" />
+            <circle cx="120" cy="102" r="4" fill="#4b1d7d" />
+            <circle cx="138" cy="102" r="4" fill="#ff8c1a" />
+
+            <!-- Cloud Icon Floating -->
+            <path d="M366 94H424C434 94 442 86 442 76C442 66.5 434.5 59 425 58.5C421.5 45.5 409.5 36 395 36C378 36 364 49.5 364 66.5C364 67.5 364 68.5 364.2 69.5C356 71.5 350 79 350 88C350 91.5 357 94 366 94Z" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.45)" stroke-width="2" />
+
+            <!-- Plant / Leaves on left -->
+            <path d="M92 316C74 282 54 268 58 244C62 224 88 228 96 254C102 274 102 296 100 316H92Z" fill="#7c73b8" />
+            <path d="M104 316C108 280 128 258 144 264C158 270 144 298 118 316H104Z" fill="#9a91d4" />
+
+            <!-- Desk Lamp -->
+            <path d="M126 226L144 202L166 218L148 242Z" fill="#1e88e5" />
+            <path d="M150 238L164 274L142 316" stroke="#807a9c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+
+            <!-- Person Torso & Head -->
+            <path d="M268 214C268 202 279 194 294 194H342C360 194 374 208 376 226L384 316H256L268 214Z" fill="#ff5a3c" />
+            <!-- Neck & Head -->
+            <rect x="309" y="172" width="22" height="26" rx="10" fill="#f7c5a8" />
+            <ellipse cx="318" cy="148" rx="28" ry="34" fill="#f7c5a8" />
+            <!-- Hair -->
+            <path d="M290 144C288 120 306 104 328 106C346 108 352 124 348 142C342 132 332 126 318 128C304 130 296 138 290 144Z" fill="#2c243b" />
+
+            <!-- Laptop -->
+            <polygon points="154,234 252,234 270,316 172,316" fill="#38bdf8" stroke="#0284c7" stroke-width="3" />
+            <rect x="170" y="310" width="142" height="8" rx="4" fill="#64748b" />
+            <!-- Hands -->
+            <ellipse cx="290" cy="308" rx="16" ry="9" fill="#f7c5a8" />
+            <ellipse cx="348" cy="306" rx="15" ry="9" fill="#f7c5a8" />
+
+            <!-- Desk Line -->
+            <line x1="48" y1="318" x2="472" y2="318" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" />
+          </svg>
+        </div>
+
+        <div class="hero-content reveal">
+          <p class="hero-greeting">Hi there, I&rsquo;m <span class="accent">Shaik Mohammed Sameer.</span></p>
+          <h1 class="hero-title">A Cloud Engineer.</h1>
+          <p class="hero-description">
+            I&rsquo;m a Cloud Engineer passionate about building scalable, secure, and resilient
+            cloud solutions. From architecting automated AWS infrastructure with Terraform to crafting
+            CI/CD pipelines and modern web applications, I thrive on turning complex engineering
+            challenges into reliable systems.
+          </p>
+          <div class="hero-actions">
+            <a href="assets/cv1.pdf" download="cv1.pdf" class="btn-pill">
+              <span class="btn-pill-text">Download CV</span>
+              <span class="btn-pill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 16l-5-5h3V4h4v7h3l-5 5zm-7 2h14v2H5v-2z" />
+                </svg>
+              </span>
+            </a>
+            <a href="#projects" class="btn-outline">View Projects</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ==================== 2. ABOUT ME SECTION ==================== -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">ABOUT <span class="accent">ME</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <h3>INFORMATION ABOUT ME</h3>
+            <p>
+              I&rsquo;m passionate about applying hands-on learning to real-world engineering challenges&mdash;from
+              designing and deploying full-stack cloud applications to automating multi-environment
+              infrastructure with Terraform and building zero-downtime CI/CD pipelines.
+            </p>
+            <p>
+              With a strong foundation in AWS, Kubernetes, Docker, and modern JavaScript frameworks, I bridge
+              the gap between software development and reliable cloud operations.
+            </p>
+            <a href="assets/cv1.pdf" download="cv1.pdf" class="btn-pill">
+              <span class="btn-pill-text">Download CV</span>
+              <span class="btn-pill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 16l-5-5h3V4h4v7h3l-5 5zm-7 2h14v2H5v-2z" />
+                </svg>
+              </span>
+            </a>
+          </div>
+
+          <div class="stats-grid reveal">
+            <article class="stat-card">
+              <p class="stat-number">30+</p>
+              <div class="stat-label">
+                <span class="stat-line" aria-hidden="true"></span>
+                <span>PROJECTS COMPLETED</span>
+              </div>
+            </article>
+            <article class="stat-card">
+              <p class="stat-number">5+</p>
+              <div class="stat-label">
+                <span class="stat-line" aria-hidden="true"></span>
+                <span>FREELANCE CLIENTS HELPED IN CLOUD MIGRATION &amp; OPTIMIZATION</span>
+              </div>
+            </article>
+            <article class="stat-card">
+              <p class="stat-number">99.9%</p>
+              <div class="stat-label">
+                <span class="stat-line" aria-hidden="true"></span>
+                <span>UPTIME DELIVERED ACROSS PRODUCTION PIPELINES</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== 3. EXPERIENCE / TIMELINE SECTION ==================== -->
+    <section id="timeline" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">MY <span class="accent">TIMELINE</span></h2>
+          <p class="section-subtitle">Academic journey and technical experience</p>
+        </div>
+
+        <div class="timeline-wrapper">
+          <article class="timeline-item reveal">
+            <div class="timeline-icon timeline-icon-edu" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zm0 13.09L4.74 12 12 8.04 19.26 12 12 16.09zM6 14.18V18c0 1.66 2.69 3 6 3s6-1.34 6-3v-3.82l-6 3.27-6-3.27z" />
+              </svg>
+            </div>
+            <div class="timeline-card">
+              <span class="timeline-badge">2023 &ndash; 2027</span>
+              <h3>BTech Computer Science with AI &amp; DS</h3>
+              <p>
+                Pursuing Bachelor of Technology in Computer Science specializing in Artificial
+                Intelligence and Data Science, building strong foundations in programming,
+                algorithms, and intelligent systems.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M20 6h-4V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2H4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2zm-10-2h4v2h-4V4z" />
+              </svg>
+            </div>
+            <div class="timeline-card">
+              <span class="timeline-badge">2025</span>
+              <h3>Web Development</h3>
+              <p>
+                Designed and built responsive, modern web interfaces and interactive applications
+                using HTML5, CSS3, and JavaScript with clean UI/UX and mobile-first layouts.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M20 6h-4V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2H4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2zm-10-2h4v2h-4V4z" />
+              </svg>
+            </div>
+            <div class="timeline-card">
+              <span class="timeline-badge">2026 &ndash; Present</span>
+              <h3>Cloud Department</h3>
+              <p>
+                Working with Linux administration and computer networking alongside core AWS cloud
+                services including Amazon S3 storage and Amazon EC2 compute infrastructure.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. PROJECTS SECTION (3D FLIP CARDS) ==================== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">MY <span class="accent">PROJECTS</span></h2>
+          <p class="section-subtitle">Hover over (or tap) any card to flip and explore source code &amp; live demos</p>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" type="button" data-filter="all">All</button>
+          <button class="filter-btn" type="button" data-filter="cloud">Cloud &amp; AWS</button>
+          <button class="filter-btn" type="button" data-filter="devops">DevOps &amp; CI/CD</button>
+          <button class="filter-btn" type="button" data-filter="web">Full-Stack Web</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="flip-card reveal" data-category="devops cloud" tabindex="0">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <div class="project-banner banner-1">
+                  <svg viewBox="0 0 320 160" fill="none" aria-hidden="true">
+                    <circle cx="70" cy="80" r="36" fill="rgba(255,255,255,0.14)" />
+                    <circle cx="160" cy="80" r="44" fill="rgba(255,140,26,0.28)" stroke="#ff8c1a" stroke-width="2" />
+                    <circle cx="250" cy="80" r="36" fill="rgba(255,255,255,0.14)" />
+                    <path d="M106 80H116M204 80H214" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="4 4" />
+                    <path d="M148 80l8 8 16-18" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span class="project-tag">CI/CD &bull; AWS</span>
+                </div>
+                <div class="project-front-body">
+                  <h3>Serverless CI/CD Pipeline on AWS</h3>
+                  <p>Automated build, test, and S3/CloudFront deployment pipeline.</p>
+                  <div class="tech-pills">
+                    <span>GitHub Actions</span><span>AWS S3</span><span>Terraform</span>
+                  </div>
+                  <span class="flip-hint">Hover to flip &rarr;</span>
+                </div>
+              </div>
+
+              <div class="flip-card-back">
+                <span class="back-badge">Cloud &amp; DevOps</span>
+                <h3>Serverless CI/CD Pipeline on AWS</h3>
+                <p>
+                  Zero-downtime deployment workflow using GitHub Actions, OIDC IAM roles, Terraform
+                  infrastructure provisioning, and CloudFront cache invalidation.
+                </p>
+                <div class="project-icon-links">
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="icon-circle-link" aria-label="GitHub Code for Serverless CI/CD Pipeline" title="GitHub Code">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2c-3.2.7-3.88-1.36-3.88-1.36a3.05 3.05 0 0 0-1.28-1.68c-1.05-.72.08-.7.08-.7a2.42 2.42 0 0 1 1.77 1.19 2.45 2.45 0 0 0 3.35.96 2.46 2.46 0 0 1 .73-1.54c-2.56-.29-5.25-1.28-5.25-5.7a4.47 4.47 0 0 1 1.19-3.1 4.15 4.15 0 0 1 .11-3.06s.97-.31 3.18 1.18a10.95 10.95 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18a4.15 4.15 0 0 1 .11 3.06 4.46 4.46 0 0 1 1.19 3.1c0 4.43-2.69 5.4-5.26 5.69a2.75 2.75 0 0 1 .79 2.13v3.16c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z" />
+                    </svg>
+                  </a>
+                  <a href="https://aws.amazon.com" target="_blank" rel="noopener noreferrer" class="icon-circle-link" aria-label="Live Demo for Serverless CI/CD Pipeline" title="Live Demo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                  </a>
+                </div>
+                <div class="project-action-buttons">
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn-card-action">GitHub Code</a>
+                  <a href="https://aws.amazon.com" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-card-primary">Live Demo</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="flip-card reveal" data-category="cloud devops" tabindex="0">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <div class="project-banner banner-2">
+                  <svg viewBox="0 0 320 160" fill="none" aria-hidden="true">
+                    <polygon points="160,28 214,58 214,108 160,138 106,108 106,58" fill="rgba(255,255,255,0.12)" stroke="#38bdf8" stroke-width="2.5" />
+                    <circle cx="160" cy="83" r="22" fill="rgba(255,140,26,0.3)" stroke="#ff8c1a" stroke-width="2" />
+                    <path d="M160 40v21M160 105v21M122 62l19 11M179 93l19 11M198 62l-19 11M141 93l-19 11" stroke="#ffffff" stroke-width="2" />
+                  </svg>
+                  <span class="project-tag">Kubernetes</span>
+                </div>
+                <div class="project-front-body">
+                  <h3>EKS Microservices Platform</h3>
+                  <p>Production Kubernetes cluster with Helm, Ingress &amp; autoscaling.</p>
+                  <div class="tech-pills">
+                    <span>Amazon EKS</span><span>Docker</span><span>Prometheus</span>
+                  </div>
+                  <span class="flip-hint">Hover to flip &rarr;</span>
+                </div>
+              </div>
+
+              <div class="flip-card-back">
+                <span class="back-badge">Kubernetes &amp; Observability</span>
+                <h3>EKS Microservices Platform</h3>
+                <p>
+                  Multi-AZ Amazon EKS architecture provisioned via Terraform, featuring Horizontal Pod
+                  Autoscaling, NGINX Ingress, and Grafana telemetry dashboards.
+                </p>
+                <div class="project-icon-links">
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="icon-circle-link" aria-label="GitHub Code for EKS Microservices Platform" title="GitHub Code">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2c-3.2.7-3.88-1.36-3.88-1.36a3.05 3.05 0 0 0-1.28-1.68c-1.05-.72.08-.7.08-.7a2.42 2.42 0 0 1 1.77 1.19 2.45 2.45 0 0 0 3.35.96 2.46 2.46 0 0 1 .73-1.54c-2.56-.29-5.25-1.28-5.25-5.7a4.47 4.47 0 0 1 1.19-3.1 4.15 4.15 0 0 1 .11-3.06s.97-.31 3.18 1.18a10.95 10.95 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18a4.15 4.15 0 0 1 .11 3.06 4.46 4.46 0 0 1 1.19 3.1c0 4.43-2.69 5.4-5.26 5.69a2.75 2.75 0 0 1 .79 2.13v3.16c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z" />
+                    </svg>
+                  </a>
+                  <a href="https://kubernetes.io" target="_blank" rel="noopener noreferrer" class="icon-circle-link" aria-label="Live Demo for EKS Microservices Platform" title="Live Demo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                  </a>
+                </div>
+                <div class="project-action-buttons">
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn-card-action">GitHub Code</a>
+                  <a href="https://kubernetes.io" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-card-primary">Live Demo</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="flip-card reveal" data-category="cloud" tabindex="0">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <div class="project-banner banner-3">
+                  <svg viewBox="0 0 320 160" fill="none" aria-hidden="true">
+                    <rect x="64" y="42" width="192" height="76" rx="12" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.45)" stroke-width="2" />
+                    <rect x="82" y="60" width="46" height="40" rx="6" fill="#ff8c1a" />
+                    <rect x="138" y="64" width="98" height="10" rx="5" fill="rgba(255,255,255,0.65)" />
+                    <rect x="138" y="84" width="70" height="10" rx="5" fill="rgba(255,255,255,0.35)" />
+                  </svg>
+                  <span class="project-tag">IaC &bull; Security</span>
+                </div>
+                <div class="project-front-body">
+                  <h3>Terraform AWS Landing Zone</h3>
+                  <p>Reusable VPC, IAM, and GuardDuty security baseline modules.</p>
+                  <div class="tech-pills">
+                    <span>Terraform</span><span>AWS VPC</span><span>Checkov</span>
+                  </div>
+                  <span class="flip-hint">Hover to flip &rarr;</span>
+                </div>
+              </div>
+
+              <div class="flip-card-back">
+                <span class="back-badge">Infrastructure as Code</span>
+                <h3>Terraform AWS Landing Zone</h3>
+                <p>
+                  Modular IaC blueprint provisioning isolated public/private subnets, NAT gateways,
+                  KMS encryption, and automated policy-as-code security scans.
+                </p>
+                <div class="project-icon-links">
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="icon-circle-link" aria-label="GitHub Code for Terraform AWS Landing Zone" title="GitHub Code">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2c-3.2.7-3.88-1.36-3.88-1.36a3.05 3.05 0 0 0-1.28-1.68c-1.05-.72.08-.7.08-.7a2.42 2.42 0 0 1 1.77 1.19 2.45 2.45 0 0 0 3.35.96 2.46 2.46 0 0 1 .73-1.54c-2.56-.29-5.25-1.28-5.25-5.7a4.47 4.47 0 0 1 1.19-3.1 4.15 4.15 0 0 1 .11-3.06s.97-.31 3.18 1.18a10.95 10.95 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18a4.15 4.15 0 0 1 .11 3.06 4.46 4.46 0 0 1 1.19 3.1c0 4.43-2.69 5.4-5.26 5.69a2.75 2.75 0 0 1 .79 2.13v3.16c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z" />
+                    </svg>
+                  </a>
+                  <a href="https://developer.hashicorp.com/terraform" target="_blank" rel="noopener noreferrer" class="icon-circle-link" aria-label="Live Demo for Terraform AWS Landing Zone" title="Live Demo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                  </a>
+                </div>
+                <div class="project-action-buttons">
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn-card-action">GitHub Code</a>
+                  <a href="https://developer.hashicorp.com/terraform" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-card-primary">Live Demo</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="flip-card reveal" data-category="web cloud" tabindex="0">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <div class="project-banner banner-4">
+                  <svg viewBox="0 0 320 160" fill="none" aria-hidden="true">
+                    <polyline points="56,116 106,84 150,98 206,52 264,64" stroke="#ff8c1a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                    <circle cx="106" cy="84" r="6" fill="#ffffff" />
+                    <circle cx="150" cy="98" r="6" fill="#ffffff" />
+                    <circle cx="206" cy="52" r="6" fill="#ffffff" />
+                    <circle cx="264" cy="64" r="6" fill="#ffffff" />
+                  </svg>
+                  <span class="project-tag">FinOps &bull; Web</span>
+                </div>
+                <div class="project-front-body">
+                  <h3>Cloud Cost &amp; FinOps Tracker</h3>
+                  <p>Real-time AWS billing insights and idle resource detector app.</p>
+                  <div class="tech-pills">
+                    <span>React</span><span>AWS Lambda</span><span>DynamoDB</span>
+                  </div>
+                  <span class="flip-hint">Hover to flip &rarr;</span>
+                </div>
+              </div>
+
+              <div class="flip-card-back">
+                <span class="back-badge">Full-Stack Cloud App</span>
+                <h3>Cloud Cost &amp; FinOps Tracker</h3>
+                <p>
+                  Full-stack dashboard querying AWS Cost Explorer APIs to surface unattached EBS volumes,
+                  right-sizing recommendations, and daily spend anomaly alerts.
+                </p>
+                <div class="project-icon-links">
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="icon-circle-link" aria-label="GitHub Code for Cloud Cost Tracker" title="GitHub Code">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2c-3.2.7-3.88-1.36-3.88-1.36a3.05 3.05 0 0 0-1.28-1.68c-1.05-.72.08-.7.08-.7a2.42 2.42 0 0 1 1.77 1.19 2.45 2.45 0 0 0 3.35.96 2.46 2.46 0 0 1 .73-1.54c-2.56-.29-5.25-1.28-5.25-5.7a4.47 4.47 0 0 1 1.19-3.1 4.15 4.15 0 0 1 .11-3.06s.97-.31 3.18 1.18a10.95 10.95 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18a4.15 4.15 0 0 1 .11 3.06 4.46 4.46 0 0 1 1.19 3.1c0 4.43-2.69 5.4-5.26 5.69a2.75 2.75 0 0 1 .79 2.13v3.16c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z" />
+                    </svg>
+                  </a>
+                  <a href="https://react.dev" target="_blank" rel="noopener noreferrer" class="icon-circle-link" aria-label="Live Demo for Cloud Cost Tracker" title="Live Demo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                  </a>
+                </div>
+                <div class="project-action-buttons">
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn-card-action">GitHub Code</a>
+                  <a href="https://react.dev" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-card-primary">Live Demo</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="flip-card reveal" data-category="devops" tabindex="0">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <div class="project-banner banner-5">
+                  <svg viewBox="0 0 320 160" fill="none" aria-hidden="true">
+                    <rect x="74" y="46" width="66" height="66" rx="10" fill="rgba(255,255,255,0.16)" stroke="#ffffff" stroke-width="2" />
+                    <rect x="180" y="46" width="66" height="66" rx="10" fill="rgba(255,140,26,0.28)" stroke="#ff8c1a" stroke-width="2" />
+                    <path d="M142 79h36" stroke="#ffffff" stroke-width="3" stroke-linecap="round" />
+                    <polygon points="172,72 182,79 172,86" fill="#ffffff" />
+                  </svg>
+                  <span class="project-tag">GitOps</span>
+                </div>
+                <div class="project-front-body">
+                  <h3>ArgoCD GitOps Sync Engine</h3>
+                  <p>Declarative multi-cluster deployment &amp; instant rollback workflow.</p>
+                  <div class="tech-pills">
+                    <span>ArgoCD</span><span>Helm</span><span>Kustomize</span>
+                  </div>
+                  <span class="flip-hint">Hover to flip &rarr;</span>
+                </div>
+              </div>
+
+              <div class="flip-card-back">
+                <span class="back-badge">GitOps Automation</span>
+                <h3>ArgoCD GitOps Sync Engine</h3>
+                <p>
+                  Git-driven Kubernetes delivery pipeline supporting dev, staging, and prod overlays
+                  with Slack webhook alerts and automated drift remediation.
+                </p>
+                <div class="project-icon-links">
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="icon-circle-link" aria-label="GitHub Code for ArgoCD GitOps Sync Engine" title="GitHub Code">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2c-3.2.7-3.88-1.36-3.88-1.36a3.05 3.05 0 0 0-1.28-1.68c-1.05-.72.08-.7.08-.7a2.42 2.42 0 0 1 1.77 1.19 2.45 2.45 0 0 0 3.35.96 2.46 2.46 0 0 1 .73-1.54c-2.56-.29-5.25-1.28-5.25-5.7a4.47 4.47 0 0 1 1.19-3.1 4.15 4.15 0 0 1 .11-3.06s.97-.31 3.18 1.18a10.95 10.95 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18a4.15 4.15 0 0 1 .11 3.06 4.46 4.46 0 0 1 1.19 3.1c0 4.43-2.69 5.4-5.26 5.69a2.75 2.75 0 0 1 .79 2.13v3.16c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z" />
+                    </svg>
+                  </a>
+                  <a href="https://argo-cd.readthedocs.io" target="_blank" rel="noopener noreferrer" class="icon-circle-link" aria-label="Live Demo for ArgoCD GitOps Sync Engine" title="Live Demo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                  </a>
+                </div>
+                <div class="project-action-buttons">
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn-card-action">GitHub Code</a>
+                  <a href="https://argo-cd.readthedocs.io" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-card-primary">Live Demo</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="flip-card reveal" data-category="web" tabindex="0">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <div class="project-banner banner-6">
+                  <svg viewBox="0 0 320 160" fill="none" aria-hidden="true">
+                    <rect x="64" y="34" width="192" height="92" rx="10" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.4)" stroke-width="2" />
+                    <circle cx="84" cy="52" r="4" fill="#ff5f56" />
+                    <circle cx="98" cy="52" r="4" fill="#ffbd2e" />
+                    <circle cx="112" cy="52" r="4" fill="#27c93f" />
+                    <path d="M88 86l18-14-18-14M116 94h36" stroke="#ff8c1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span class="project-tag">Full-Stack</span>
+                </div>
+                <div class="project-front-body">
+                  <h3>DevPulse Status &amp; Incident Hub</h3>
+                  <p>Real-time uptime monitor with WebSockets &amp; incident timeline.</p>
+                  <div class="tech-pills">
+                    <span>TypeScript</span><span>Node.js</span><span>PostgreSQL</span>
+                  </div>
+                  <span class="flip-hint">Hover to flip &rarr;</span>
+                </div>
+              </div>
+
+              <div class="flip-card-back">
+                <span class="back-badge">Web Application</span>
+                <h3>DevPulse Status &amp; Incident Hub</h3>
+                <p>
+                  Lightweight service health dashboard checking HTTP endpoints every 30s, tracking
+                  p95 latency, and broadcasting status updates via WebSockets.
+                </p>
+                <div class="project-icon-links">
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="icon-circle-link" aria-label="GitHub Code for DevPulse Status Hub" title="GitHub Code">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2c-3.2.7-3.88-1.36-3.88-1.36a3.05 3.05 0 0 0-1.28-1.68c-1.05-.72.08-.7.08-.7a2.42 2.42 0 0 1 1.77 1.19 2.45 2.45 0 0 0 3.35.96 2.46 2.46 0 0 1 .73-1.54c-2.56-.29-5.25-1.28-5.25-5.7a4.47 4.47 0 0 1 1.19-3.1 4.15 4.15 0 0 1 .11-3.06s.97-.31 3.18 1.18a10.95 10.95 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18a4.15 4.15 0 0 1 .11 3.06 4.46 4.46 0 0 1 1.19 3.1c0 4.43-2.69 5.4-5.26 5.69a2.75 2.75 0 0 1 .79 2.13v3.16c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z" />
+                    </svg>
+                  </a>
+                  <a href="https://nodejs.org" target="_blank" rel="noopener noreferrer" class="icon-circle-link" aria-label="Live Demo for DevPulse Status Hub" title="Live Demo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                  </a>
+                </div>
+                <div class="project-action-buttons">
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn-card-action">GitHub Code</a>
+                  <a href="https://nodejs.org" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-card-primary">Live Demo</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. BLOGS SECTION ==================== -->
+    <section id="blogs" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">MY <span class="accent">BLOGS</span></h2>
+          <p class="section-subtitle">Insights on Cloud Engineering, DevOps automation, and full-stack architecture</p>
+        </div>
+
+        <div class="blogs-grid">
+          <article class="blog-card reveal" data-blog-id="0">
+            <div class="blog-thumb thumb-1">
+              <svg viewBox="0 0 360 190" fill="none" aria-hidden="true">
+                <rect width="360" height="190" fill="url(#g1)" />
+                <defs>
+                  <linearGradient id="g1" x1="0" y1="0" x2="360" y2="190" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#1f1147" />
+                    <stop offset="1" stop-color="#5b21b6" />
+                  </linearGradient>
+                </defs>
+                <rect x="34" y="34" width="130" height="122" rx="10" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.25)" />
+                <rect x="196" y="34" width="130" height="122" rx="10" fill="rgba(255,140,26,0.22)" stroke="#ff8c1a" />
+                <path d="M164 95h32" stroke="#ffffff" stroke-width="3" stroke-dasharray="5 5" />
+                <text x="99" y="100" fill="#ffffff" font-size="14" font-family="Poppins, sans-serif" font-weight="600" text-anchor="middle">Frontend</text>
+                <text x="261" y="100" fill="#ffffff" font-size="14" font-family="Poppins, sans-serif" font-weight="600" text-anchor="middle">AWS Cloud</text>
+              </svg>
+            </div>
+            <div class="blog-body">
+              <span class="blog-meta">Architecture &bull; 5 min read</span>
+              <h3>Building a Full-Stack Web App: Frontend + Cloud Backend</h3>
+              <p>How to pair a static edge-cached SPA with serverless APIs and DynamoDB.</p>
+              <button type="button" class="blog-read-btn" data-blog-index="0">Read Article &rarr;</button>
+            </div>
+          </article>
+
+          <article class="blog-card reveal" data-blog-id="1">
+            <div class="blog-thumb thumb-2">
+              <svg viewBox="0 0 360 190" fill="none" aria-hidden="true">
+                <rect width="360" height="190" fill="url(#g2)" />
+                <defs>
+                  <linearGradient id="g2" x1="0" y1="0" x2="360" y2="190" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#0f172a" />
+                    <stop offset="1" stop-color="#2563eb" />
+                  </linearGradient>
+                </defs>
+                <circle cx="180" cy="95" r="52" fill="rgba(255,255,255,0.12)" stroke="#60a5fa" stroke-width="2" />
+                <path d="M158 95l14 14 30-30" stroke="#ff8c1a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="blog-body">
+              <span class="blog-meta">Cloud Trends &bull; 4 min read</span>
+              <h3>Staying Updated with the Latest Cloud &amp; DevOps Trends</h3>
+              <p>Curated engineering newsletters, CNCF radar updates, and hands-on lab habits.</p>
+              <button type="button" class="blog-read-btn" data-blog-index="1">Read Article &rarr;</button>
+            </div>
+          </article>
+
+          <article class="blog-card reveal" data-blog-id="2">
+            <div class="blog-thumb thumb-3">
+              <svg viewBox="0 0 360 190" fill="none" aria-hidden="true">
+                <rect width="360" height="190" fill="url(#g3)" />
+                <defs>
+                  <linearGradient id="g3" x1="0" y1="0" x2="360" y2="190" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#27104e" />
+                    <stop offset="1" stop-color="#9333ea" />
+                  </linearGradient>
+                </defs>
+                <path d="M180 34l56 24v40c0 34-24 58-56 68-32-10-56-34-56-68V58l56-24z" fill="rgba(255,140,26,0.22)" stroke="#ff8c1a" stroke-width="2.5" />
+                <rect x="166" y="86" width="28" height="22" rx="4" fill="#ffffff" />
+                <path d="M172 86v-8a8 8 0 0 1 16 0v8" stroke="#ffffff" stroke-width="2.5" />
+              </svg>
+            </div>
+            <div class="blog-body">
+              <span class="blog-meta">Security &bull; 6 min read</span>
+              <h3>Best Practices for Securing Your Cloud Infrastructure</h3>
+              <p>Least-privilege IAM, private VPC endpoints, and secrets rotation checklists.</p>
+              <button type="button" class="blog-read-btn" data-blog-index="2">Read Article &rarr;</button>
+            </div>
+          </article>
+
+          <article class="blog-card reveal" data-blog-id="3">
+            <div class="blog-thumb thumb-4">
+              <svg viewBox="0 0 360 190" fill="none" aria-hidden="true">
+                <rect width="360" height="190" fill="url(#g4)" />
+                <defs>
+                  <linearGradient id="g4" x1="0" y1="0" x2="360" y2="190" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#3b261d" />
+                    <stop offset="1" stop-color="#b45309" />
+                  </linearGradient>
+                </defs>
+                <path d="M110 120h140c14 0 24-10 24-22 0-12-9-21-21-22-5-18-21-31-41-31-23 0-42 18-43 40-15 2-27 14-27 29 0 3 1 6 2 6z" fill="rgba(255,255,255,0.18)" stroke="#ffffff" stroke-width="2" />
+                <text x="180" y="148" fill="#fde68a" font-size="13" font-family="Poppins, sans-serif" font-weight="600" text-anchor="middle">AWS BEGINNER GUIDE</text>
+              </svg>
+            </div>
+            <div class="blog-body">
+              <span class="blog-meta">AWS Basics &bull; 7 min read</span>
+              <h3>Getting Started with AWS: A Beginner&rsquo;s Guide</h3>
+              <p>Core services every cloud engineer should master first: IAM, VPC, EC2, and S3.</p>
+              <button type="button" class="blog-read-btn" data-blog-index="3">Read Article &rarr;</button>
+            </div>
+          </article>
+
+          <article class="blog-card reveal" data-blog-id="4">
+            <div class="blog-thumb thumb-5">
+              <svg viewBox="0 0 360 190" fill="none" aria-hidden="true">
+                <rect width="360" height="190" fill="url(#g5)" />
+                <defs>
+                  <linearGradient id="g5" x1="0" y1="0" x2="360" y2="190" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#1e1b4b" />
+                    <stop offset="1" stop-color="#4338ca" />
+                  </linearGradient>
+                </defs>
+                <circle cx="110" cy="95" r="24" fill="#ff8c1a" />
+                <circle cx="180" cy="95" r="24" fill="rgba(255,255,255,0.22)" stroke="#ffffff" stroke-width="2" />
+                <circle cx="250" cy="95" r="24" fill="#10b981" />
+                <path d="M134 95h22M204 95h22" stroke="#ffffff" stroke-width="3" />
+              </svg>
+            </div>
+            <div class="blog-body">
+              <span class="blog-meta">CI/CD &bull; 5 min read</span>
+              <h3>CI/CD with GitHub Actions &amp; AWS: Automate Deployments</h3>
+              <p>Eliminate long-lived AWS keys using OpenID Connect (OIDC) federation.</p>
+              <button type="button" class="blog-read-btn" data-blog-index="4">Read Article &rarr;</button>
+            </div>
+          </article>
+
+          <article class="blog-card reveal" data-blog-id="5">
+            <div class="blog-thumb thumb-6">
+              <svg viewBox="0 0 360 190" fill="none" aria-hidden="true">
+                <rect width="360" height="190" fill="url(#g6)" />
+                <defs>
+                  <linearGradient id="g6" x1="0" y1="0" x2="360" y2="190" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#111827" />
+                    <stop offset="1" stop-color="#0369a1" />
+                  </linearGradient>
+                </defs>
+                <rect x="64" y="48" width="96" height="94" rx="10" fill="rgba(56,189,248,0.22)" stroke="#38bdf8" stroke-width="2" />
+                <rect x="200" y="48" width="96" height="94" rx="10" fill="rgba(255,140,26,0.22)" stroke="#ff8c1a" stroke-width="2" />
+                <text x="112" y="100" fill="#ffffff" font-size="14" font-family="Poppins, sans-serif" font-weight="600" text-anchor="middle">Docker</text>
+                <text x="180" y="100" fill="#94a3b8" font-size="14" font-family="Poppins, sans-serif" font-weight="700" text-anchor="middle">VS</text>
+                <text x="248" y="100" fill="#ffffff" font-size="14" font-family="Poppins, sans-serif" font-weight="600" text-anchor="middle">K8s</text>
+              </svg>
+            </div>
+            <div class="blog-body">
+              <span class="blog-meta">Containers &bull; 5 min read</span>
+              <h3>Docker vs Kubernetes: What&rsquo;s the Difference?</h3>
+              <p>When a single container runtime is enough and when orchestration pays off.</p>
+              <button type="button" class="blog-read-btn" data-blog-index="5">Read Article &rarr;</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. CONTACT SECTION ==================== -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">LET&rsquo;S <span class="accent">CONNECT</span></h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <p class="contact-intro">
+              Have a project idea or just want to chat about cloud technologies? Feel free to reach
+              out. I&rsquo;m always excited to collaborate and build together!
+            </p>
+
+            <div class="info-cards">
+              <div class="info-pill">
+                <span class="info-label">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" />
+                  </svg>
+                  Location
+                </span>
+                <span class="info-value">: Bangalore, India</span>
+              </div>
+
+              <div class="info-pill">
+                <span class="info-label">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                  </svg>
+                  Email
+                </span>
+                <span class="info-value">: shaikmohammedsameer25@gmail.com</span>
+              </div>
+
+              <div class="info-pill">
+                <span class="info-label">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zm-6 11.18V18c0 1.66 2.69 3 6 3s6-1.34 6-3v-3.82l-6 3.27-6-3.27z" />
+                  </svg>
+                  Education
+                </span>
+                <span class="info-value">: BTech CSE (AI &amp; DS)</span>
+              </div>
+
+              <div class="info-pill">
+                <span class="info-label">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />
+                  </svg>
+                  Phone
+                </span>
+                <span class="info-value">: 9392965047</span>
+              </div>
+
+              <div class="info-pill">
+                <span class="info-label">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a8.26 8.26 0 0 1 0-4h3.38a16.52 16.52 0 0 0-.14 2c0 .68.05 1.35.14 2H4.26zm.81 2h2.95a15.65 15.65 0 0 0 1.38 3.56A8.03 8.03 0 0 1 5.07 16zm2.95-8H5.07a8.03 8.03 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.02 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66a14.47 14.47 0 0 1-.16-2c0-.68.06-1.35.16-2h4.68c.1.65.16 1.32.16 2s-.06 1.35-.16 2zm.26 5.56A15.65 15.65 0 0 0 15.98 16h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14c.09-.65.14-1.32.14-2s-.05-1.35-.14-2h3.38a8.26 8.26 0 0 1 0 4h-3.38z" />
+                  </svg>
+                  Languages
+                </span>
+                <span class="info-value">: English, Hindi, Telugu</span>
+              </div>
+            </div>
+
+            <div class="social-row">
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5A1.97 1.97 0 1 0 5.25 7.44 1.97 1.97 0 1 0 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.2 8.22A3.64 3.64 0 0 0 12.92 10.02V8.5H9.56C9.6 9.45 9.56 19.5 9.56 19.5H12.92V13.35C12.92 13.02 12.95 12.69 13.05 12.46A2.1 2.1 0 0 1 15.02 11.05C16.41 11.05 17.07 12.11 17.07 13.66V19.5H20.44V13.02Z" />
+                </svg>
+              </a>
+              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Twitter">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M22.46 6c-.77.35-1.6.58-2.46.69a4.3 4.3 0 0 0 1.88-2.38 8.59 8.59 0 0 1-2.72 1.04 4.28 4.28 0 0 0-7.29 3.9A12.14 12.14 0 0 1 3.04 4.7a4.28 4.28 0 0 0 1.32 5.71 4.24 4.24 0 0 1-1.94-.54v.05a4.28 4.28 0 0 0 3.43 4.2 4.3 4.3 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.97A8.59 8.59 0 0 1 2 18.88a12.11 12.11 0 0 0 6.56 1.92c7.88 0 12.19-6.53 12.19-12.19 0-.19 0-.37-.01-.56A8.72 8.72 0 0 0 22.46 6z" />
+                </svg>
+              </a>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2c-3.2.7-3.88-1.36-3.88-1.36a3.05 3.05 0 0 0-1.28-1.68c-1.05-.72.08-.7.08-.7a2.42 2.42 0 0 1 1.77 1.19 2.45 2.45 0 0 0 3.35.96 2.46 2.46 0 0 1 .73-1.54c-2.56-.29-5.25-1.28-5.25-5.7a4.47 4.47 0 0 1 1.19-3.1 4.15 4.15 0 0 1 .11-3.06s.97-.31 3.18 1.18a10.95 10.95 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18a4.15 4.15 0 0 1 .11 3.06 4.46 4.46 0 0 1 1.19 3.1c0 4.43-2.69 5.4-5.26 5.69a2.75 2.75 0 0 1 .79 2.13v3.16c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z" />
+                </svg>
+              </a>
+              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="YouTube">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.92 4.78 12 4.78 12 4.78s-5.92 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.7 28.7 0 0 0 2 12a28.7 28.7 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.72.46 7.64.46 7.64.46s5.92 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.7 28.7 0 0 0 22 12a28.7 28.7 0 0 0-.42-4.81zM10 15V9l5.2 3-5.2 3z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <form id="contact-form" class="contact-form reveal" novalidate>
+            <div class="form-row">
+              <label for="contact-name" class="sr-only">Your Name</label>
+              <input id="contact-name" name="name" type="text" placeholder="Your Name" required autocomplete="name" />
+              <label for="contact-email" class="sr-only">Your Email</label>
+              <input id="contact-email" name="email" type="email" placeholder="Your Email" required autocomplete="email" />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-subject" class="sr-only">Enter Subject</label>
+              <input id="contact-subject" name="subject" type="text" placeholder="Enter Subject" required />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message" class="sr-only">Your Message</label>
+              <textarea id="contact-message" name="message" rows="6" placeholder="Your Message..." required></textarea>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn-submit">
+                <span>Send Message</span>
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" />
+                </svg>
+              </button>
+              <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- Blog Article Preview Modal -->
+  <div id="blog-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close article">&times;</button>
+      <span id="modal-meta" class="blog-meta"></span>
+      <h3 id="modal-title"></h3>
+      <div id="modal-content" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
